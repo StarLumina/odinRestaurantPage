@@ -1,0 +1,27 @@
+*{
+    color: white;
+    background-color: #006600;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+
+nav>button{
+    font-size: 1rem;
+    font-weight: 700;
+    border: solid white 6px;
+    border-radius: 1rem;
+    padding: 12px 3rem;
+    margin: 1rem;
+}
+
+#content{
+    border: solid white 1rem;
+    border-radius: 1rem;
+    padding: 1rem;
+    padding-bottom: 5rem;
+}
