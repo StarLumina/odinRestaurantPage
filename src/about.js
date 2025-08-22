@@ -1,8 +1,8 @@
-const homePage = (function (){
+const aboutPage = (function (){
     const content = document.getElementById('content')
     const restaurantName = document.createElement('h1')
     const reviewBlock = document.createElement('div')
-    const review = document.createElement('q')
+    const review = document.createElement('h3')
     const reviewer = document.createElement('p')
     reviewBlock.appendChild(review)
     reviewBlock.appendChild(reviewer)
@@ -16,13 +16,13 @@ const homePage = (function (){
     const direction = document.createElement('p')
     directionBlock.appendChild(directionTitle)
     directionBlock.appendChild(direction)
-    restaurantName.textContent = 'La Casa de Toño'
-    review.textContent='La comida de mi casa es la mas chingona la neta'
-    reviewer.textContent='Antonio'
-    hours.textContent='Horario de servicio'
-    schedule.textContent='De 12 a 12, 24/7, 365'
-    directionTitle.textContent='Direccion'
-    direction.textContent='Canal Río Churubusco 1635, CEDA, Iztapalapa, 09040 Ciudad de México, CDMX'
+    restaurantName.textContent = 'FAQ'
+    review.textContent='Cual es la receta del pozole?'
+    reviewer.textContent='Si te digo eso tendria que eliminarte'
+    hours.textContent='De quien es la casa?'
+    schedule.textContent='De Toño'
+    directionTitle.textContent='Es cierto lo de los bolsillos de los meseros?'
+    direction.textContent='Sin comentarios'
     const display = () => {
         content.appendChild(restaurantName)
         content.appendChild(reviewBlock)
@@ -32,4 +32,4 @@ const homePage = (function (){
     return {display}
 })()
 
-export {homePage}
+export {aboutPage}

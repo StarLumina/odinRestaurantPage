@@ -1,6 +1,8 @@
 import './style.css'
 import {homePage} from "./home"
 import {menuPage} from './menu'
+import {aboutPage} from "./about"
+
 const contentDiv = document.getElementById('content')
 const navBUttons= document.getElementById('navButtons')
 homePage.display()
@@ -18,6 +20,8 @@ navBUttons.addEventListener('click', (event)=>{
             homePage.display()
         } else if (event.target.textContent=='Menu'){
             menuPage.display()
+        } else if (event.target.textContent=='About'){
+            aboutPage.display()
         }
     }
 })
